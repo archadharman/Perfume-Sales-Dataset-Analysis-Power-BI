@@ -35,6 +35,8 @@ Key areas covered:
 
 ## 💰 Dashboard 2: Profitability & Margin Analysis
 
+![Perfume Sales Analysis Dashboard](./PERFUME%20SALES%20ANALYSIS%20-%20Revenue%20&%20Sales%20Performance%20Dashboard.png)
+
 Key areas covered:
 
 - Analyzed brand-wise net profit and average profit margins.
